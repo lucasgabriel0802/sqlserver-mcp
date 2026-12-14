@@ -1,0 +1,31 @@
+{
+  "default": "principal",
+  "databases": {
+    "principal": {
+      "server": "localhost\\SQLEXPRESS",
+      "port": 1433,
+      "database": "ClinicaDB",
+      "trusted_connection": true,
+      "user": "",
+      "password": "",
+      "encrypt": "yes",
+      "trust_server_certificate": true,
+      "allow_dml": false,
+      "allow_ddl": false,
+      "description": "Banco principal (somente leitura)"
+    },
+    "homologacao": {
+      "server": "192.168.1.10",
+      "port": 1433,
+      "database": "ClinicaDB_HMG",
+      "trusted_connection": false,
+      "user": "sa",
+      "password": "CHANGE_ME",
+      "encrypt": "optional",
+      "trust_server_certificate": true,
+      "allow_dml": true,
+      "allow_ddl": true,
+      "description": "Ambiente de homologação"
+    }
+  }
+}

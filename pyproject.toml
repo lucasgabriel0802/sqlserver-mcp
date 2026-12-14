@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sqlserver-mcp"
+version = "0.1.0"
+description = "MCP Server for Microsoft SQL Server - Multi-database, schema inspection, execution plans and health diagnostics"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "mcp>=1.0.0",
+    "pyodbc>=5.1.0",
+    "python-dotenv>=1.0.0"
+]
+
+[project.scripts]
+sqlserver-mcp = "sqlserver_mcp.server:main"
